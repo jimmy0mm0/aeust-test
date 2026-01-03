@@ -45,6 +45,10 @@ http.createServer((req, res) => {
   // Switch根據不同路由要寫的部分
 // Switch根據不同路由要寫的部分
   //需先安裝ejs模組：npm install ejs
+
+
+
+
   switch (req.url) { //根據網址列不同的請求路徑，使用switch判斷設定不同的回應內容
     case '/': //當請求為「/」
       filePath = '/index.ejs'; //設定回應內容為讀取檔案'/index.ejs'
@@ -62,7 +66,6 @@ http.createServer((req, res) => {
 
 
 
-  
 
   // ==========================================
   // 步驟 2: 判斷文件類型（提取副檔名）

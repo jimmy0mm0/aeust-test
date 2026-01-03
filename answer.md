@@ -9,30 +9,27 @@
 1. a.
 
 Ans: 
+```js
 陣列儲存，const不可變動
-
-
-
+```
 
 1. b.
 
 Ans:
 ```js
 function getLowStock(products) {
-  var newProducts = []; //宣告一個陣列用來存放庫存量少於10的商品名稱
+  var newProducts = []; //宣告陣列用來存放庫存量少於10的商品
     
-    for (var i = 0; i < products.length; i++) { //使用for迴圈查看所有商品
-        if (products[i].stock < 10) { //假如資料函式中的商品數量少於10,則執行下列程式
+    for (var i = 0; i < products.length; i++) { //用for迴圈查看所有商品
+        if (products[i].stock < 10) { //資料商品數量少於10,則執行下列程式
 
-            newProducts.push(products[i].name); //將商品庫存少於10的商品名稱使用push()方法新增至新的陣列newProducts中
+            newProducts.push(products[i].name); //將商品庫存少於10的商品使用push()新增至陣列newProducts中
         }
     }
-    console.log("庫存少於 10 的項目：",newProducts); // 印出字串"庫存少於 10 的項目："以及newProducts陣列內容
+    console.log("庫存少於 10 的項目：",newProducts); // 印出"少於 10 的項目："以及newProducts陣列內容
     return newProducts; //回傳newProducts陣列
 }
 ```
-
-
 
 1. c.
 
@@ -76,7 +73,6 @@ function updateStock(products, updates) {
 
 Ans:
 ```js
-// 請寫 switch完成各個收到不同的請求以及輸出不同的回應字串 (使用 switch)
   switch (url) { //根據網址列不同的請求路徑，使用switch判斷設定不同的回應內容
     case '/': //當請求為「/」
       answer = 'index.html 輸出部分'; //設定回應內容為字串'index.html 輸出部分'
@@ -90,14 +86,18 @@ Ans:
       answer = 'error.html 輸出部分'; //設定回應內容為字串'error.html 輸出部分'
       break; //結束本次case
     }
-    ```
+```
+  答案1. ![alt text](image-1.png)
+
+  答案2.![alt text](image-2.png)
+
+  答案3.![alt text](image-3.png)
+
 
 2. b.
 
 Ans:
-```` js
-// Switch根據不同路由要寫的部分
-  //需先安裝ejs模組：npm install ejs
+``` js
   switch (req.url) { //根據網址列不同的請求路徑，使用switch判斷設定不同的回應內容
     case '/': //當請求為「/」
       filePath = '/index.ejs'; //設定回應內容為讀取檔案'/index.ejs'
@@ -110,10 +110,9 @@ Ans:
   // 判斷是否為靜態資源請求（CSS、JS、PNG）,如果其中之一符合,則執行下列程式
   if (req.url.endsWith('.css') || req.url.endsWith('.js') || req.url.endsWith('.png')) { 
     fileOtherFile = req.url; //設定回應內容為請求的路徑
-}
+    }
 ```
-
-<!--  請撰寫時，第一句話再寫一次  -->
+答案1跟答案2. ![alt text](image-4.png)
 
 2. c.
 
@@ -133,13 +132,27 @@ Ans:
             res.end(content404); //將404 錯誤頁面的內容發送給客戶端
           } 
         });
-        ```
-
-<!--  請撰寫時，第一句話和最後一句再寫一次  -->
+```
+答案1. ![alt text](image-5.png)
 
 2. d.
 
 Ans:
+```js
 三次
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 

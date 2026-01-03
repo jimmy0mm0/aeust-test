@@ -23,12 +23,10 @@ const server = http.createServer(function (request, response) {
       break; //結束本次case
     }
 
-
-
-  
   response.setHeader('Content-Type', 'text/plain;charset=utf-8'); //設置回應頭編碼為utf-8，避免中文亂碼
   response.end(answer);
 });
+
 //3、啟動伺服器監聽8888埠
 server.listen('8888', function () {
   console.log("伺服器啟動成功，訪問：http://127.0.0.1:8888")
